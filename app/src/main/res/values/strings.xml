@@ -1,0 +1,6 @@
+<resources>
+    <!-- otros strings que ya tengas -->
+
+    <!-- Descripción accesible para la imagen de perfil -->
+    <string name="profile_image">Imagen de perfil</string>
+</resources>

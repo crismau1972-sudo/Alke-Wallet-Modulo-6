@@ -1,0 +1,24 @@
+# Tu .gitignore está OK ✅
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Comandos CORREGIDOS:
+git init
+git add .
+git commit -m "Alke Wallet M6 completa"
+git remote add origin https://github.com/crismau1972-sudo/Alke-Wallet-Modulo-6.git
+git branch -M principal
+git push -u origin principal  # ← ✅ "principal" en vez de "main"
